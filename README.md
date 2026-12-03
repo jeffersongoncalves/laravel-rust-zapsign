@@ -2,6 +2,10 @@
 
 # Laravel Rust ZapSign
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-zapsign?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-zapsign/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-zapsign/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-zapsign/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-zapsign?style=flat-square)](LICENSE.md)
+
 [ZapSign](https://zapsign.com.br) (Brazilian e-signature) REST client for [Laravel for Rust](https://laravel.com/rust): documents (direct or from templates, sync or async), extra documents, signers, signature placement, batch signing and cancellation, plus webhook secret verification. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-zapsign](https://github.com/jeffersongoncalves/laravel-zapsign). The PHP package's database models and queued jobs aren't part of this crate. Store what you need from the webhook events yourself.
