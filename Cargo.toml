@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-zapsign"
+name = "jeffersongoncalves-laravel-rust-zapsign"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "ZapSign e-signature client for Laravel for Rust: documents, templ
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-zapsign"
 keywords = ["laravel", "zapsign", "e-signature", "brazil", "api-client"]
+
+[lib]
+name = "laravel_rust_zapsign"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

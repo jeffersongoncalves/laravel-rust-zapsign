@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-zapsign](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-zapsign = "0.2"
+jeffersongoncalves-laravel-rust-zapsign = "0.2"
 ```
 
 ```rust
